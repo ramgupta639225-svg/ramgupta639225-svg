@@ -1,169 +1,135 @@
 # Hi, I'm Shardendu Prakash Gupta 👋
 
-### Python Backend Developer | Django & Flask | REST API Development
+### Python Backend Developer | Django | Django REST Framework | Flask
 
-I am an aspiring **Python Backend Developer** passionate about building scalable, secure, and efficient backend applications. I enjoy solving problems, designing RESTful APIs, working with databases, and developing real-world applications using Python.
+I'm an Entry-Level Python Backend Developer with hands-on internship experience in building REST APIs and backend applications using Python, Django, Django REST Framework, and Flask.
 
-I have hands-on experience with **Python, Django, Django REST Framework (DRF), Flask, SQL, and database management** through personal projects and internship assignments.
-
-I continuously work on improving my backend development skills, writing clean code, understanding software architecture, and building practical applications.
+I enjoy developing backend logic, designing relational databases, implementing secure authentication systems, and building reliable and maintainable applications.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎯 Aspiring Python Backend Developer.
-- 🐍 Focused on Python, Django, Django REST Framework, and Flask.
-- 🔗 Experienced in developing RESTful APIs and backend applications.
-- 🗄️ Interested in database design, ORM, and query optimization.
-- 🔐 Worked on authentication, authorization, JWT, OTP, and user management.
-- 🚀 Built multiple practical backend projects and internship assignments.
-- 📚 Continuously learning Data Structures & Algorithms and backend development.
-- 💡 Believe in learning by building real-world applications.
+- 🎓 Bachelor of Arts (BA) – Bundelkhand University, Jhansi.
+- 💻 Focused on Python Backend Development.
+- 🚀 Hands-on internship experience in Django, DRF, and Flask.
+- 🔐 Experience with JWT authentication, OTP verification, and authorization.
+- 🗄️ Worked with PostgreSQL, MySQL, Django ORM, and SQLAlchemy ORM.
+- 📚 Continuously learning and improving my backend development skills.
+- 🎯 Open to entry-level Python Backend Developer opportunities.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-- Python
-- SQL
+**Programming Language**
 
-### Backend Development
+- Python
+
+**Backend Frameworks**
+
 - Django
 - Django REST Framework (DRF)
 - Flask
-- RESTful API Development
-- CRUD Operations
-- API Integration
-- Authentication & Authorization
-- JWT Authentication
-- OTP Verification
-- Pagination, Filtering, Searching & Ordering
 
-### Databases & ORM
+**Databases & ORM**
+
 - PostgreSQL
 - MySQL
-- SQLite
 - Django ORM
 - SQLAlchemy ORM
-- Database Design & Relationships
 
-### Frontend Basics
-- HTML5
-- CSS3
-- Bootstrap
-- Jinja2 Templates
+**API & Authentication**
 
-### Tools & Technologies
+- RESTful APIs
+- JWT Authentication (SimpleJWT)
+- Token Blacklisting
+- OTP Verification
+- Email Verification
+- Authentication & Authorization
+
+**Tools & Platforms**
+
 - Git & GitHub
 - Postman
 - VS Code
 - PyCharm
-- Virtual Environments
-- Environment Variables (.env)
+- Render
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. E-Commerce Backend API
-**Tech Stack:** Python, Django, Django REST Framework, PostgreSQL
+### 1. Secure Order Processing API
 
-- Implemented product listing and product detail APIs.
-- Designed database relationships for products, carts, cart items, and orders.
-- Implemented authenticated cart management.
-- Added cart item addition and removal functionality.
-- Used serializers and API views for request validation and response handling.
-- Worked on stock management and order processing.
+A backend REST API built using Django REST Framework and PostgreSQL.
 
-### 2. EduTrack – Student Learning Management System
-**Tech Stack:** Python, Flask, SQLAlchemy, PostgreSQL, HTML, CSS
+- Implemented JWT authentication and role-based access control for Admin, Staff, and Customer users.
+- Developed transactional inventory management with stock IN/OUT/SET operations and row-level locking.
+- Built multi-product order processing with 20+ endpoints and 6 secure status transitions.
 
-- Developed a student learning and progress tracking application.
-- Implemented user authentication and admin functionality.
-- Created student, course, habit, and assignment management modules.
-- Implemented password reset and email verification functionality.
-- Added Excel data export functionality.
-- Developed student progress calculation and dashboard features.
+**Tech Stack:** Python, Django REST Framework, PostgreSQL
+
+🔗 Repository: [Secure Order Processing API](https://github.com/shardendu-gupta/Secure-Order-Processing-API)
+
+---
+
+### 2. EduTrack – Student Knowledge Tracking System
+
+A Flask-based application for tracking student course and habit completion.
+
+- Developed a dual-role system with admin-managed student accounts and personalized student dashboards.
+- Managed course and habit modules using SQLAlchemy relationships.
+- Implemented progress tracking, completion analytics, and Excel report exports.
+
+**Tech Stack:** Python, Flask, MySQL, HTML, CSS
+
+🔗 Repository: [EduTrack](https://github.com/shardendu-gupta/EduTrack)
+
+---
 
 ### 3. Flask Authentication System
-**Tech Stack:** Python, Flask, SQLAlchemy, Flask-Login, HTML, CSS, Jinja2
 
-- Implemented user registration and login.
-- Developed OTP-based registration verification.
-- Added password reset functionality using OTP.
-- Implemented session-based authentication using Flask-Login.
-- Added user profile and profile photo management.
+A Flask-based authentication application focused on account security and user management.
 
-### 4. Expense Tracker
-**Tech Stack:** Python, Flask, PostgreSQL, SQLAlchemy, Flask-Migrate
+- Implemented registration, login, OTP recovery, and email verification workflows.
+- Integrated Bcrypt password hashing, session management, and expiring OTPs.
+- Developed profile management, image uploads, and account deletion functionality.
 
-- Built a personal expense management application.
-- Integrated PostgreSQL for persistent data storage.
-- Used SQLAlchemy ORM for database operations.
-- Implemented user authentication.
-- Used Flask-Migrate for database schema management.
+**Tech Stack:** Python, Flask, MySQL, HTML, CSS
+
+🔗 Repository: [Flask Authentication System](https://github.com/shardendu-gupta/Flask-Authentication-System)
 
 ---
 
 ## 💼 Internship Experience
 
-### Backend Development – CodeAlpha
-- Completed internship assignments involving backend development.
-- Built a Simple URL Shortener.
-- Developed an Event Registration System.
-- Created a Job Board Platform.
+**Backend Developer Intern – InfozaTech**
+- Developed Django REST Framework services, JWT authentication, and asynchronous background job processing.
 
-### Backend Development – CodSoft
-- Developed a Student Record Management API.
-- Built a Contact Management System.
-- Implemented a Library Management System.
-- Practiced API development, database relationships, and CRUD operations.
+**Backend Developer Intern – CodSoft**
+- Built Student Records, Contact Management, and Library Management REST APIs.
 
-### Backend Development – InfozaTech
-- Developed a User Authentication API.
-- Implemented JWT authentication and refresh tokens.
-- Built a Background Job & Notification Service.
-- Developed an E-Commerce Backend API.
+**Backend Developer Intern – CodeAlpha**
+- Developed Flask URL Shortener, Django Event Registration API, and Job Board Platform.
 
 ---
 
-## 📜 Certifications & Internship Programs
+## 📜 Certifications
 
-- CodeAlpha – Backend Development
-- CodSoft – Backend Development
-- InfozaTech – Backend Development
-- Cognifyz Technologies – Python Development
-- Saiket Systems – Python Development
+- Python Programming – Datheon
+- Python Development – Cognifyz IT Solutions
 
 ---
 
-## 🎓 Education
+## 🤝 Connect With Me
 
-**Bachelor of Arts (B.A.)**  
-Bundelkhand University, Jhansi
-
----
-
-## 📈 Current Learning Goals
-
-- Advanced Python Programming
-- Django & Django REST Framework
-- REST API Architecture
-- Database Design and Optimization
-- Data Structures & Algorithms
-- Problem Solving with Python
-- Backend System Design
-- Writing clean, maintainable, and reusable code
-
-
-I am always interested in connecting with developers, learning new technologies, collaborating on projects, and exploring Python Backend Development opportunities.
-
-**GitHub:** https://github.com/shardendu-gupta
-
-**LinkedIn:** https://www.linkedin.com/in/shardendu-prakash-gupta-b53785389/
+- **GitHub:** [shardendu-gupta](https://github.com/shardendu-gupta)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shardendu-prakash-gupta-b53785389/)
+- **Email:** s.shardendu63@gmail.com
 
 ---
 
-⭐ *Building practical solutions, learning continuously, and growing as a Python Backend Developer.*
+⭐ Thanks for visiting my profile!
+
+I'm always interested in learning, building backend applications, and exploring opportunities in Python Backend Development.
